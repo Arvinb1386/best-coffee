@@ -14,6 +14,10 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS%20v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
+<br />
+
+<img src="docs/preview.png" alt="Best Coffee Preview" width="100%" />
+
 </div>
 
 ---
@@ -34,6 +38,16 @@ Explore the live interactive experience on GitHub Pages:
 - **Menu & Category Filtering (`CellarGrid`, `DiscoverPanel`)**: Browse curated Espresso, Cold Brew, Ceremonial Matcha & Tea, and fresh French Pastries with instant category switching and search.
 - **Product Detail & Tasting Profiles (`ProductDetailPanel`, `ProductVisual`)**: Rich tasting notes, roast/preparation highlights, and interactive customization before adding to the cart.
 - **Slide-Over Cart & Checkout (`CartPanel`, `CheckoutModal`)**: Real-time item management, quantity controls, and streamlined order placement.
+
+---
+
+## Full Page Preview
+
+<details>
+<summary>Click to view the full-page screenshot</summary>
+<br />
+<img src="docs/showcase-full.png" alt="Best Coffee Full Page Screenshot" width="100%" />
+</details>
 
 ---
 

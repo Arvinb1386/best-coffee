@@ -14,6 +14,10 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS%20v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
+<br />
+
+<img src="docs/preview.png" alt="پیش‌نمایش بهترین قهوه" width="100%" />
+
 </div>
 
 ---
@@ -36,6 +40,16 @@
 - **منوی دسته‌بندی‌شده و جستجو (`CellarGrid`, `DiscoverPanel`)**: مرور نوشیدنی‌های اسپرسو، کلد برو، ماچا و چای و شیرینی‌های تازه فرانسوی با فیلتر سریع.
 - **صفحه جزئیات و پروفایل طعم (`ProductDetailPanel`, `ProductVisual`)**: نمایش مشخصات طعمی، جزئیات آماده‌سازی و انتخاب گزینه پیش از افزودن به سبد خرید.
 - **سبد خرید کشویی و ثبت سفارش (`CartPanel`, `CheckoutModal`)**: مدیریت لحظه‌ای اقلام، تغییر تعداد و فرآیند سریع ثبت سفارش.
+
+---
+
+## پیش‌نمایش کامل صفحه
+
+<details>
+<summary>برای مشاهده اسکرین‌شات کامل صفحه کلیک کنید</summary>
+<br />
+<img src="docs/showcase-full.png" alt="اسکرین‌شات کامل صفحه بهترین قهوه" width="100%" />
+</details>
 
 ---
 
