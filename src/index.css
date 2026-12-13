@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Baloo Bhaijaan 2", -apple-system, BlinkMacSystemFont, "Segoe UI", Tahoma, sans-serif;
+  --font-script: "Gulzar", serif;
+
+  --color-espresso: #4E2219;
+  --color-espresso-dark: #34150E;
+  --color-espresso-soft: #754032;
+  --color-oat-canvas: #EDE3DC;
+  --color-crema-surface: #FAF4EF;
+  --color-latte-card: #DFC0AC;
+  --color-caramel: #F5C796;
+  --color-peach-start: #FCEEE3;
+  --color-peach-end: #F8DAC2;
+  --color-roast-ink: #281812;
+  --color-muted-mocha: #6D5247;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: linear-gradient(155deg, #F3EAE4 0%, #E7D9CF 52%, #E0CFC4 100%);
+    min-height: 100vh;
+    color: var(--color-roast-ink);
+  }
+
+  html,
+  body,
+  * {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar,
+  *::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.mask-cup-feather {
+  -webkit-mask-image: radial-gradient(ellipse 68% 72% at 50% 50%, black 42%, transparent 94%);
+  mask-image: radial-gradient(ellipse 68% 72% at 50% 50%, black 42%, transparent 94%);
+}
+
+/* RTL feather: fades cleanly toward the right where Persian total text sits */
+.mask-beans-feather-rtl {
+  -webkit-mask-image: linear-gradient(to left, transparent 0%, black 34%, black 100%);
+  mask-image: linear-gradient(to left, transparent 0%, black 34%, black 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
